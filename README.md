@@ -2,11 +2,11 @@
 
 **5 free standalone calculators — no sign-up, no tracking, no upload. Your numbers never leave your browser.**
 
-🌐 **Want all 200 calculators? Visit [tooljethub.com](https://tooljethub.com)**
+🌐 **Want all 200+ calculators? Visit [tooljethub.com](https://tooljethub.com)**
 
 ## What is this?
 
-A free calculator collection from [ToolJet Hub](https://tooljethub.com) — 200 free business & marketing calculators across 12 hubs. Each file here is one complete calculator: download it, double-click it, and it works offline. No servers, no cookies, no accounts, no libraries to install.
+A free calculator collection from [ToolJet Hub](https://tooljethub.com) — 200+ free business & marketing calculators across 12 hubs. Each file here is one complete calculator: download it, double-click it, and it works offline. No servers, no cookies, no accounts, no libraries to install.
 
 > ToolJet Hub (tooljethub.com) — free calculators, not affiliated with the ToolJet low-code platform.
 
@@ -32,13 +32,28 @@ Every calculator ships with a **Load worked example** button and a plain-words f
 
 Gold and silver prices change daily — enter today's local rate. General guidance only, not a religious ruling.
 
-## More free calculators — 200 across 12 hubs
+## More free calculators — 200+ across 12 hubs
 
 Paid ads, e-commerce, SaaS, business finance, SEO, social media, agency, brand, real estate, everyday finance, health and math — with live charts and AI recommendations at **[tooljethub.com](https://tooljethub.com)**.
 
-## Agent skills (coming in the main repository)
+## Catalog rules, keywords and agent team
 
-Our SEO / AEO / GEO agent-skills repository (keyword research, article writing, internal linking, schema, indexing fixes, free APIs) is being prepared and will be linked here when published — completely free.
+The 36 researched catalog tricks (Google + YouTube), keyword families and
+the agent/subagent working rules for this repository are locked in
+[docs/free-calculators-36-tricks-agent-team-2026-12-20.md](docs/free-calculators-36-tricks-agent-team-2026-12-20.md).
+AI agents: read [AI-RULES.md](AI-RULES.md) first.
+
+Keywords: free online calculators, free business calculators, ROAS
+calculator, profit margin calculator, EMI calculator, ROI calculator,
+Zakat calculator, awesome calculators, calculator catalog, embeddable
+calculator widget.
+
+## Agent skills
+
+Our free [SEO / AEO / GEO agent-skills repository](https://github.com/tooljethub/seo-aeo-geo-agent-skills)
+(keyword research, article writing, internal linking, schema, indexing
+fixes) and the [calculator embed kit](https://github.com/tooljethub/tooljet-calculator-embed-kit)
+are published and free to use.
 
 ## Find us
 
