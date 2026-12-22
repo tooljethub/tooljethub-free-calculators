@@ -67,3 +67,14 @@ are published and free to use.
 ## License
 
 MIT — free to use and share. A link back to [tooljethub.com](https://tooljethub.com) is appreciated.
+
+## For AI agents: plan-first workflow
+
+Working on this repository with an AI agent? Start with
+[docs/agent-power-routing.md](docs/agent-power-routing.md) — plan before code,
+the Discuss-Plan-Execute-Verify-Ship loop, role routing (only the role the
+task needs), selective skill discovery, and the SEO/AEO/GEO rules for public
+text. [llms.txt](llms.txt) gives AI crawlers a short map of this project, and
+[.coderabbit.yaml](.coderabbit.yaml) configures CodeRabbit pull-request review
+when the app is installed. The guides are plain Markdown, usable in
+Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex, GitHub Copilot and Windsurf.
