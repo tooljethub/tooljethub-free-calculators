@@ -2,6 +2,14 @@
 
 All notable changes to this repository are recorded here, newest first.
 
+## 2026-12-22
+- Added CODE_OF_CONDUCT.md, completing the standard community files
+  (LICENSE, CONTRIBUTING.md, SECURITY.md, CHANGELOG.md were already present).
+- Verified live: all five calculator HTML files linked from the README
+  (ROAS, profit margin vs markup, EMI/loan, ROI, Zakat) exist in this
+  repository. No animation library was added — these calculators stay
+  offline, single-file, and dependency-free.
+
 ## 2026-12-21
 - Added LICENSE (MIT), CONTRIBUTING.md, SECURITY.md, and this CHANGELOG.md.
 
